@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" fill="none">
+  <defs>
+    <radialGradient id="voidGlow" cx="84%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#5b21b6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#07060d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="55%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#07060d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4c1d95" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.95"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect width="1200" height="280" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="280" fill="#07060d"/>
+    <rect width="1200" height="280" fill="url(#voidGlow)">
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Subtle Precision Grid -->
+    <g stroke="#ffffff" stroke-opacity="0.032" stroke-width="1">
+      <path d="M0 70H1200M0 140H1200M0 210H1200"/>
+      <path d="M120 0V280M240 0V280M360 0V280M480 0V280M600 0V280M720 0V280M840 0V280M960 0V280M1080 0V280"/>
+    </g>
+
+    <!-- Animated Orbital Singularity -->
+    <g transform="translate(1005, 140) rotate(-32)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="34s" repeatCount="indefinite"/>
+        <ellipse cx="0" cy="0" rx="135" ry="135" stroke="#6d28d9" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="180 120"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="18s" repeatCount="indefinite"/>
+        <ellipse cx="0" cy="0" rx="92" ry="92" stroke="url(#ringGrad)" stroke-width="2.2" stroke-dasharray="210 90 120 110"/>
+        <circle cx="92" cy="0" r="2.2" fill="#e9d5ff" opacity="0.9"/>
+      </g>
+      <circle cx="0" cy="0" r="62" fill="#05040a" stroke="#7c3aed" stroke-opacity="0.6" stroke-width="1.2"/>
+      <ellipse cx="0" cy="0" rx="168" ry="20" stroke="url(#ringGrad)" stroke-width="2" stroke-opacity="0.85">
+        <animate attributeName="rx" values="164;176;164" dur="5s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+
+    <!-- Top Hairline Meta -->
+    <g transform="translate(64, 58)">
+      <rect x="0" y="-9" width="28" height="3" fill="#a855f7"/>
+      <text x="40" y="-3" fill="#a1a1aa" font-family="'SF Mono', 'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="12.5" letter-spacing="2.2">KENYRB974 / GRENOBLE, FR</text>
+    </g>
+
+    <!-- Main Editorial Title -->
+    <text x="64" y="148" fill="#f5f3ff" font-family="'SF Pro Display', 'Segoe UI Variable Display', 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2.4">Keny Reboul</text>
+
+    <!-- Subtitle -->
+    <text x="64" y="192" fill="#a1a1aa" font-family="'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.3">Infrastructure, systèmes d’hébergement et logiciels en Go.</text>
+
+    <!-- Bottom Accent Rule & Tag -->
+    <rect x="64" y="228" width="460" height="1.5" fill="url(#accentLine)"/>
+    <text x="64" y="254" fill="#c4b5fd" font-family="'SF Mono', 'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="1.6">VOID HOSTING  —  CAIRN  —  OPEN-SOURCE</text>
+
+    <!-- Outer Border -->
+    <rect x="0.5" y="0.5" width="1199" height="279" rx="13.5" stroke="#221f33" stroke-width="1"/>
+  </g>
+</svg>
